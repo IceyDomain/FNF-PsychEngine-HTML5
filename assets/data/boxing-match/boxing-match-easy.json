@@ -1,0 +1,593 @@
+{
+  "song": {
+    "song": "Boxing Match",
+    "notes": [
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": []
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": []
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            4411.79,
+            0,
+            0.0
+          ],
+          [
+            5479.91,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            6548.03,
+            3,
+            0.0
+          ],
+          [
+            7592.93,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            8637.82,
+            1,
+            0.0
+          ],
+          [
+            9705.94,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            10774.06,
+            2,
+            0.0
+          ],
+          [
+            11842.18,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            12910.29,
+            0,
+            0.0
+          ],
+          [
+            13931.97,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            15000.09,
+            3,
+            0.0
+          ],
+          [
+            16253.97,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            17322.09,
+            1,
+            0.0
+          ],
+          [
+            18390.2,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            19435.1,
+            2,
+            0.0
+          ],
+          [
+            20503.22,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            21571.34,
+            0,
+            0.0
+          ],
+          [
+            22639.46,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            23707.57,
+            3,
+            0.0
+          ],
+          [
+            24915.01,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            25983.13,
+            1,
+            0.0
+          ],
+          [
+            27051.25,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            28119.37,
+            2,
+            0.0
+          ],
+          [
+            29187.48,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            30232.38,
+            0,
+            0.0
+          ],
+          [
+            31300.5,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            32368.62,
+            3,
+            0.0
+          ],
+          [
+            33436.73,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            34481.63,
+            1,
+            0.0
+          ],
+          [
+            35549.75,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            36710.75,
+            2,
+            0.0
+          ],
+          [
+            37848.53,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            38916.64,
+            0,
+            0.0
+          ],
+          [
+            39984.76,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            41029.66,
+            3,
+            0.0
+          ],
+          [
+            42097.78,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            43165.9,
+            1,
+            0.0
+          ],
+          [
+            44234.01,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            45278.91,
+            2,
+            0.0
+          ],
+          [
+            46347.03,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            47415.15,
+            0,
+            0.0
+          ],
+          [
+            48483.27,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            49528.16,
+            3,
+            0.0
+          ],
+          [
+            50596.28,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            51664.4,
+            1,
+            0.0
+          ],
+          [
+            52732.52,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            53777.41,
+            2,
+            0.0
+          ],
+          [
+            54845.53,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            55913.65,
+            0,
+            0.0
+          ],
+          [
+            56958.55,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            58026.67,
+            3,
+            0.0
+          ],
+          [
+            59094.78,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            60162.9,
+            1,
+            0.0
+          ],
+          [
+            61207.8,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            62275.92,
+            2,
+            0.0
+          ],
+          [
+            63251.16,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            64226.39,
+            0,
+            0.0
+          ],
+          [
+            65248.07,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            66362.63,
+            3,
+            0.0
+          ],
+          [
+            67430.75,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            68475.65,
+            1,
+            0.0
+          ],
+          [
+            69543.76,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            70542.22,
+            2,
+            0.0
+          ],
+          [
+            71563.9,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            72655.24,
+            0,
+            0.0
+          ],
+          [
+            73769.8,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            74861.13,
+            3,
+            0.0
+          ],
+          [
+            75859.59,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            77159.91,
+            1,
+            0.0
+          ],
+          [
+            79017.51,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": []
+      }
+    ],
+    "bpm": 112.35,
+    "needsVoices": false,
+    "speed": 0.9,
+    "player1": "bf",
+    "player2": "dad",
+    "gfVersion": "gf",
+    "stage": "stage",
+    "mania": 3,
+    "validScore": true,
+    "video": "boxingMatch"
+  },
+  "generatedBy": "Psych Engine"
+}

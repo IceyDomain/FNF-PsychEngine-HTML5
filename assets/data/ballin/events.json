@@ -1,0 +1,26 @@
+{
+  "song": {
+    "song": "Ballin",
+    "notes": [
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            193500,
+            -1,
+            "Space Prompt",
+            "195000",
+            ""
+          ]
+        ]
+      }
+    ],
+    "bpm": 152.0,
+    "needsVoices": false,
+    "player1": "bf",
+    "player2": "dad",
+    "mania": 3
+  },
+  "generatedBy": "Psych Engine"
+}

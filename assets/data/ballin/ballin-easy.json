@@ -1,0 +1,2600 @@
+{
+  "song": {
+    "song": "Ballin",
+    "notes": [
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            162.54,
+            0,
+            0.0
+          ],
+          [
+            998.46,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            1834.38,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            3366.89,
+            1,
+            0.0
+          ],
+          [
+            4109.93,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            4806.53,
+            2,
+            0.0
+          ],
+          [
+            5549.57,
+            3,
+            0.0
+          ],
+          [
+            6292.61,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            7105.31,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            7918.0,
+            3,
+            0.0
+          ],
+          [
+            8707.48,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            9520.18,
+            1,
+            0.0
+          ],
+          [
+            10309.66,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            11099.14,
+            2,
+            0.0
+          ],
+          [
+            11888.62,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            12701.32,
+            0,
+            0.0
+          ],
+          [
+            13514.01,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            14303.49,
+            3,
+            0.0
+          ],
+          [
+            15116.19,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            15905.67,
+            1,
+            0.0
+          ],
+          [
+            16695.15,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            17507.85,
+            2,
+            0.0
+          ],
+          [
+            18297.32,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            19110.02,
+            0,
+            0.0
+          ],
+          [
+            19899.5,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            20712.2,
+            3,
+            0.0
+          ],
+          [
+            21501.68,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            22314.38,
+            1,
+            0.0
+          ],
+          [
+            23103.85,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            23916.55,
+            2,
+            0.0
+          ],
+          [
+            24706.03,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            25495.51,
+            0,
+            0.0
+          ],
+          [
+            26308.21,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            27097.69,
+            3,
+            0.0
+          ],
+          [
+            27910.39,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            28699.86,
+            1,
+            0.0
+          ],
+          [
+            29512.56,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            30302.04,
+            2,
+            0.0
+          ],
+          [
+            31114.74,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            31904.22,
+            0,
+            0.0
+          ],
+          [
+            32716.92,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            33506.39,
+            3,
+            0.0
+          ],
+          [
+            34295.87,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            35108.57,
+            1,
+            0.0
+          ],
+          [
+            35898.05,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            36710.75,
+            2,
+            0.0
+          ],
+          [
+            37500.23,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            38312.93,
+            0,
+            0.0
+          ],
+          [
+            39102.4,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            39915.1,
+            3,
+            0.0
+          ],
+          [
+            40704.58,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            41517.28,
+            1,
+            0.0
+          ],
+          [
+            42306.76,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            43096.24,
+            2,
+            0.0
+          ],
+          [
+            43908.93,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            44698.41,
+            0,
+            0.0
+          ],
+          [
+            45511.11,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            46300.59,
+            3,
+            0.0
+          ],
+          [
+            47090.07,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            47902.77,
+            1,
+            0.0
+          ],
+          [
+            48715.46,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            49504.94,
+            2,
+            0.0
+          ],
+          [
+            50294.42,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            51107.12,
+            0,
+            0.0
+          ],
+          [
+            51896.6,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            52709.3,
+            3,
+            0.0
+          ],
+          [
+            53498.78,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            54311.47,
+            1,
+            0.0
+          ],
+          [
+            55100.95,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            55913.65,
+            2,
+            0.0
+          ],
+          [
+            56703.13,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            57515.83,
+            0,
+            0.0
+          ],
+          [
+            58305.31,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            59094.78,
+            3,
+            0.0
+          ],
+          [
+            59907.48,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            60696.96,
+            1,
+            0.0
+          ],
+          [
+            61509.66,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            62299.14,
+            2,
+            0.0
+          ],
+          [
+            63111.84,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            63901.32,
+            0,
+            0.0
+          ],
+          [
+            64690.79,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            65503.49,
+            3,
+            0.0
+          ],
+          [
+            66292.97,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            67105.67,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            67895.15,
+            0,
+            0.0
+          ],
+          [
+            68707.85,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            69497.32,
+            3,
+            0.0
+          ],
+          [
+            70310.02,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            71099.5,
+            1,
+            0.0
+          ],
+          [
+            71912.2,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            72724.9,
+            2,
+            0.0
+          ],
+          [
+            73537.6,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            74327.07,
+            0,
+            0.0
+          ],
+          [
+            75116.55,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            75929.25,
+            3,
+            0.0
+          ],
+          [
+            76718.73,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            77531.43,
+            1,
+            0.0
+          ],
+          [
+            78320.91,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            79133.61,
+            2,
+            0.0
+          ],
+          [
+            79923.08,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            80735.78,
+            0,
+            0.0
+          ],
+          [
+            81525.26,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            82314.74,
+            3,
+            0.0
+          ],
+          [
+            83127.44,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            83916.92,
+            1,
+            0.0
+          ],
+          [
+            84729.61,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            85519.09,
+            2,
+            0.0
+          ],
+          [
+            86331.79,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            87121.27,
+            0,
+            0.0
+          ],
+          [
+            87933.97,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            88723.45,
+            3,
+            0.0
+          ],
+          [
+            89536.15,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            90325.62,
+            1,
+            0.0
+          ],
+          [
+            91115.1,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            91927.8,
+            2,
+            0.0
+          ],
+          [
+            92717.28,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            93529.98,
+            0,
+            0.0
+          ],
+          [
+            94319.46,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            95132.15,
+            3,
+            0.0
+          ],
+          [
+            95921.63,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            96734.33,
+            1,
+            0.0
+          ],
+          [
+            97523.81,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            98336.51,
+            2,
+            0.0
+          ],
+          [
+            99125.99,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            99915.46,
+            0,
+            0.0
+          ],
+          [
+            100728.16,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            101517.64,
+            3,
+            0.0
+          ],
+          [
+            102307.12,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            103119.82,
+            1,
+            0.0
+          ],
+          [
+            103932.52,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            104722.0,
+            2,
+            0.0
+          ],
+          [
+            105534.69,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            106324.17,
+            0,
+            0.0
+          ],
+          [
+            107136.87,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            107926.35,
+            3,
+            0.0
+          ],
+          [
+            108739.05,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            109528.53,
+            1,
+            0.0
+          ],
+          [
+            110318.0,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            111130.7,
+            2,
+            0.0
+          ],
+          [
+            111920.18,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            112732.88,
+            0,
+            0.0
+          ],
+          [
+            113522.36,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            114335.06,
+            3,
+            0.0
+          ],
+          [
+            115124.54,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            115937.23,
+            1,
+            0.0
+          ],
+          [
+            116726.71,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            117539.41,
+            2,
+            0.0
+          ],
+          [
+            118328.89,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            119118.37,
+            0,
+            0.0
+          ],
+          [
+            119931.07,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            120720.54,
+            3,
+            0.0
+          ],
+          [
+            121533.24,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            122322.72,
+            1,
+            0.0
+          ],
+          [
+            123135.42,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            123924.9,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            124737.6,
+            1,
+            0.0
+          ],
+          [
+            125527.07,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            126339.77,
+            2,
+            0.0
+          ],
+          [
+            127129.25,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            127918.73,
+            0,
+            0.0
+          ],
+          [
+            128731.43,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            129520.91,
+            3,
+            0.0
+          ],
+          [
+            130333.61,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            131123.08,
+            1,
+            0.0
+          ],
+          [
+            131935.78,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            132725.26,
+            2,
+            0.0
+          ],
+          [
+            133514.74,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            134327.44,
+            0,
+            0.0
+          ],
+          [
+            135140.14,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            135929.61,
+            3,
+            0.0
+          ],
+          [
+            136742.31,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            137531.79,
+            1,
+            0.0
+          ],
+          [
+            138321.27,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            139110.75,
+            2,
+            0.0
+          ],
+          [
+            139923.45,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            140736.15,
+            0,
+            0.0
+          ],
+          [
+            141525.62,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            142338.32,
+            3,
+            0.0
+          ],
+          [
+            143127.8,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            143917.28,
+            1,
+            0.0
+          ],
+          [
+            144729.98,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            145519.46,
+            2,
+            0.0
+          ],
+          [
+            146332.15,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            147121.63,
+            0,
+            0.0
+          ],
+          [
+            147934.33,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            148723.81,
+            3,
+            0.0
+          ],
+          [
+            149536.51,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            150325.99,
+            1,
+            0.0
+          ],
+          [
+            151115.46,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            151928.16,
+            2,
+            0.0
+          ],
+          [
+            152717.64,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            153530.34,
+            0,
+            0.0
+          ],
+          [
+            154319.82,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            155132.52,
+            3,
+            0.0
+          ],
+          [
+            155922.0,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            156734.69,
+            1,
+            0.0
+          ],
+          [
+            157524.17,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            158313.65,
+            2,
+            0.0
+          ],
+          [
+            159126.35,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            159915.83,
+            0,
+            0.0
+          ],
+          [
+            160728.53,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            161518.0,
+            3,
+            0.0
+          ],
+          [
+            162330.7,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            163120.18,
+            1,
+            0.0
+          ],
+          [
+            163932.88,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            164722.36,
+            2,
+            0.0
+          ],
+          [
+            165535.06,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            167067.57,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            167880.27,
+            3,
+            0.0
+          ],
+          [
+            168669.75,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            169482.45,
+            1,
+            0.0
+          ],
+          [
+            170271.93,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            171084.63,
+            2,
+            0.0
+          ],
+          [
+            171874.1,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            173429.84,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            174080.0,
+            3,
+            0.0
+          ],
+          [
+            174962.36,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            175705.4,
+            1,
+            0.0
+          ],
+          [
+            176471.66,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            177214.69,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            178956.19,
+            0,
+            0.0
+          ],
+          [
+            179699.23,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            180442.27,
+            3,
+            0.0
+          ],
+          [
+            181185.31,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            181951.56,
+            1,
+            0.0
+          ],
+          [
+            182694.6,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            183437.64,
+            2,
+            0.0
+          ],
+          [
+            184180.68,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            184946.94,
+            0,
+            0.0
+          ],
+          [
+            185689.98,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            186456.24,
+            3,
+            0.0
+          ],
+          [
+            187199.27,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            187942.31,
+            1,
+            0.0
+          ],
+          [
+            188708.57,
+            0,
+            0.0
+          ],
+          [
+            189451.61,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            190194.65,
+            3,
+            0.0
+          ],
+          [
+            190960.91,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            191703.95,
+            1,
+            0.0
+          ],
+          [
+            192446.98,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            193213.24,
+            2,
+            0.0
+          ],
+          [
+            193956.28,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            194699.32,
+            0,
+            0.0
+          ],
+          [
+            195442.36,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            196208.62,
+            3,
+            0.0
+          ],
+          [
+            196951.66,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            197694.69,
+            1,
+            0.0
+          ],
+          [
+            198437.73,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            199203.99,
+            2,
+            0.0
+          ],
+          [
+            199947.03,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            200690.07,
+            0,
+            0.0
+          ],
+          [
+            201456.33,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            202199.37,
+            3,
+            0.0
+          ],
+          [
+            202942.4,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            203708.66,
+            1,
+            0.0
+          ],
+          [
+            204451.7,
+            3,
+            0.0
+          ],
+          [
+            205194.74,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            205961.0,
+            1,
+            0.0
+          ],
+          [
+            206704.04,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            207447.07,
+            2,
+            0.0
+          ],
+          [
+            208282.99,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            209118.91,
+            0,
+            0.0
+          ],
+          [
+            209931.61,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            210721.09,
+            3,
+            0.0
+          ],
+          [
+            211533.79,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            212323.27,
+            1,
+            0.0
+          ],
+          [
+            213089.52,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            213832.56,
+            2,
+            0.0
+          ],
+          [
+            214575.6,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            215318.64,
+            0,
+            0.0
+          ],
+          [
+            216084.9,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            216827.94,
+            3,
+            0.0
+          ],
+          [
+            217570.98,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            218314.01,
+            1,
+            0.0
+          ],
+          [
+            219080.27,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            219823.31,
+            2,
+            0.0
+          ],
+          [
+            220566.35,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            221332.61,
+            0,
+            0.0
+          ],
+          [
+            222075.65,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            222818.68,
+            3,
+            0.0
+          ],
+          [
+            223561.72,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            224327.98,
+            1,
+            0.0
+          ],
+          [
+            225071.02,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            225814.06,
+            2,
+            0.0
+          ],
+          [
+            226580.32,
+            3,
+            0.0
+          ],
+          [
+            227323.36,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            228066.39,
+            1,
+            0.0
+          ],
+          [
+            228832.65,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            229575.69,
+            2,
+            0.0
+          ],
+          [
+            230318.73,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            231084.99,
+            0,
+            0.0
+          ],
+          [
+            231828.03,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            232571.07,
+            3,
+            0.0
+          ],
+          [
+            233314.1,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            234057.14,
+            1,
+            0.0
+          ],
+          [
+            234823.4,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            235566.44,
+            2,
+            0.0
+          ],
+          [
+            236309.48,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            237075.74,
+            0,
+            0.0
+          ],
+          [
+            237818.78,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            238585.03,
+            3,
+            0.0
+          ],
+          [
+            239328.07,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            240071.11,
+            1,
+            0.0
+          ],
+          [
+            240814.15,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            241580.41,
+            2,
+            0.0
+          ],
+          [
+            242323.45,
+            1,
+            0.0
+          ],
+          [
+            243066.49,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            243809.52,
+            2,
+            0.0
+          ],
+          [
+            244575.78,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            245318.82,
+            0,
+            0.0
+          ],
+          [
+            246085.08,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            246828.12,
+            3,
+            0.0
+          ],
+          [
+            247571.16,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            248314.2,
+            1,
+            0.0
+          ],
+          [
+            249080.45,
+            0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            249823.49,
+            2,
+            0.0
+          ],
+          [
+            250566.53,
+            3,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            251309.57,
+            0,
+            0.0
+          ],
+          [
+            252075.83,
+            1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            252818.87,
+            3,
+            0.0
+          ],
+          [
+            253561.9,
+            2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            254304.94,
+            1,
+            0.0
+          ],
+          [
+            254978.32,
+            0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "bpm": 152.0,
+    "needsVoices": false,
+    "speed": 0.9,
+    "player1": "bf",
+    "player2": "dad",
+    "gfVersion": "gf",
+    "stage": "stage",
+    "mania": 3,
+    "validScore": true,
+    "video": "ballin"
+  },
+  "generatedBy": "Psych Engine"
+}

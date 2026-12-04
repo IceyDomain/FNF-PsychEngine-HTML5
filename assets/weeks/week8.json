@@ -1,0 +1,18 @@
+{
+	"songs": [
+		["Boxing Match", "bf", [45, 122, 214]],
+		["Ballin", "bf", [232, 130, 48]]
+	],
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"weekBackground": "stage",
+	"storyName": "The ReMATch",
+	"weekBefore": "week6",
+	"weekName": "The ReMATch",
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"hideFreeplay": false
+}
