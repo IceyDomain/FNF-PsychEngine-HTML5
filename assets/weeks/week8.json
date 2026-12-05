@@ -13,6 +13,6 @@
 	"weekBefore": "week6",
 	"weekName": "The ReMATch",
 	"startUnlocked": true,
-	"hideStoryMode": true,
+	"hideStoryMode": false,
 	"hideFreeplay": false
 }

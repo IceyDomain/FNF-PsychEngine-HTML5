@@ -284691,6 +284691,9 @@ var PlayState = function(TransIn,TransOut) {
 	this.curSong = "";
 	this.camZooming = false;
 	this.eventNotes = [];
+	this.spacePromptActive = false;
+	this.spacePromptEnd = 0;
+	this.spacePromptText = null;
 	this.unspawnNotes = [];
 	this.songSpeed = 1;
 	this.GF_Y = 130;
@@ -284753,6 +284756,9 @@ PlayState.prototype = $extend(MusicBeatState.prototype,{
 	,grpNoteSplashes: null
 	,camZooming: null
 	,curSong: null
+	,spacePromptActive: null
+	,spacePromptEnd: null
+	,spacePromptText: null
 	,gfSpeed: null
 	,health: null
 	,combo: null
@@ -286847,6 +286853,9 @@ PlayState.prototype = $extend(MusicBeatState.prototype,{
 			});
 		}
 		this.checkEventNote();
+		if(this.spacePromptActive && Conductor.songPosition > this.spacePromptEnd) {
+			this.finishSpacePrompt(false);
+		}
 		if(!this.inCutscene) {
 			if(!this.cpuControlled) {
 				this.keyShit();
@@ -286912,9 +286921,37 @@ PlayState.prototype = $extend(MusicBeatState.prototype,{
 		var pressed = Reflect.getProperty(PlayerSettings.player1.controls,key);
 		return pressed;
 	}
+	,finishSpacePrompt: function(success) {
+		if(!this.spacePromptActive) {
+			return;
+		}
+		this.spacePromptActive = false;
+		if(!success) {
+			this.health -= 0.5 * this.healthLoss;
+		}
+		if(this.spacePromptText != null) {
+			this.remove(this.spacePromptText,true);
+			this.spacePromptText = null;
+		}
+	}
 	,triggerEventNote: function(eventName,value1,value2) {
 		var _gthis = this;
 		switch(eventName) {
+		case "Space Prompt":
+			if(!this.cpuControlled) {
+				this.spacePromptEnd = parseFloat(value1) + ClientPrefs.noteOffset;
+				if(isNaN(this.spacePromptEnd) || this.spacePromptEnd <= Conductor.songPosition) {
+					this.spacePromptEnd = Conductor.songPosition + 1500;
+				}
+				this.spacePromptActive = true;
+				this.spacePromptText = new flixel_text_FlxText(0,flixel_FlxG.height * 0.15,flixel_FlxG.width,"PRESS SPACE!",36);
+				this.spacePromptText.setFormat("VCR OSD Mono",36,-1,"center",flixel_text_FlxTextBorderStyle.OUTLINE,-16777216);
+				this.spacePromptText.set_borderSize(2);
+				this.spacePromptText.scrollFactor.set();
+				this.spacePromptText.set_cameras([this.camHUD]);
+				this.add(this.spacePromptText);
+			}
+			break;
 		case "Add Camera Zoom":
 			if(ClientPrefs.camZooms && flixel_FlxG.camera.zoom < 1.35) {
 				var camZoom = parseFloat(value1);
@@ -287699,6 +287736,10 @@ PlayState.prototype = $extend(MusicBeatState.prototype,{
 	}
 	,onKeyPress: function(event) {
 		var eventKey = event.keyCode;
+		if(eventKey == 32 && this.spacePromptActive && !this.paused) {
+			this.finishSpacePrompt(Conductor.songPosition <= this.spacePromptEnd);
+			return;
+		}
 		var key = this.getKeyFromEvent(eventKey);
 		if(!this.cpuControlled && !this.paused && key > -1 && flixel_FlxG.keys.checkStatus(eventKey,2)) {
 			if(!this.boyfriend.stunned && this.generatedMusic && !this.endingSong) {
