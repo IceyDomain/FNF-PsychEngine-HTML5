@@ -1,0 +1,37 @@
+{
+	"songs": [
+		[
+			"boxing-match",
+			"matt",
+			[
+				255,
+				0,
+				0
+			]
+		],
+[
+			"ballin",
+			"matt",
+						[
+				0,
+				120,
+				255
+			]
+
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "matt",
+	"difficulties": "canon, baby",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "Ready for the Remattch kiddo?",
+	"weekName": "matt",
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

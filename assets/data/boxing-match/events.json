@@ -1,0 +1,26 @@
+{
+  "song": {
+    "song": "Boxing Match",
+    "notes": [
+      {
+        "lengthInSteps": 16,
+        "mustHitSection": true,
+        "sectionNotes": [
+          [
+            34000,
+            -1,
+            "Space Prompt",
+            "36000",
+            ""
+          ]
+        ]
+      }
+    ],
+    "bpm": 112.35,
+    "needsVoices": false,
+    "player1": "bf",
+    "player2": "matt",
+    "mania": 3
+  },
+  "generatedBy": "Psych Engine"
+}

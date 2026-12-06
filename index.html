@@ -25,7 +25,9 @@
 	
 	<style>
 		html,body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-		#openfl-content { background: #000000; width: 100%; height: 100%; }
+		#openfl-content { background: transparent; width: 100%; height: 100%; position: relative; z-index: 1; }
+		#openfl-content canvas { background: transparent !important; }
+		#rematch-video { display: none; position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; background: #000; pointer-events: none; }
 		@font-face {
 			font-family: 'Pixel Arial 11 Bold';
 			src: url('assets/fonts/pixel.eot?#iefix') format('embedded-opentype'),
@@ -69,9 +71,13 @@
 	
 	<noscript>This webpage makes extensive use of JavaScript. Please enable JavaScript in your web browser to view this page.</noscript>
 	
+	<video id="rematch-video" muted playsinline preload="auto">
+		<source src="./assets/videos/boxingMatch.mp4" type="video/mp4">
+	</video>
 	<div id="openfl-content"></div>
 
 	<script type="text/javascript">
+		window.rematchVideo = document.getElementById("rematch-video");
 		lime.embed ("PsychEngine", "openfl-content", 1280, 720, { parameters: {} });
 	</script>
 	
